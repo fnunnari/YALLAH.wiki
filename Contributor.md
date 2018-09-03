@@ -1,10 +1,10 @@
 
 # Manual - Contributing to the YALLAH project
 
-This document is a chapter of the [YALLAH Manual](Manual%20-%20Main.md) series.
+This document is a chapter of the [YALLAH Manual](Home) series.
 In this chapter we describe how to develop new features and functionalities that cleanly integrates with existing ones.
 
-The software architecture of ???, together with a set of guidelines, allows developers to implement new features which work on the same virtual character.
+The software architecture of YALLAH, together with a set of guidelines, allows developers to implement new features which work on the same virtual character.
   * The software architecture aims at supporting different real-time game engines.
   * (Under investigation) An automated mechanism to prevent or manage conflicts between functionalities.
 

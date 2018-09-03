@@ -1,4 +1,4 @@
-# Project ??? - Developers: Controlling the Behavior of Characters
+# Project YALLAH - Developers Manual: Controlling the Behavior of Characters
 
 ## The high-level API
 
@@ -7,9 +7,14 @@ The big table
 
 ## High-Level API in Unity
 
+TODO
+
 ## High-Level API in WebGL
 
+TODO
+
 ### Setup and Build
+
   * add main Unity script
   * add native modules
   * javascript files (setup_public_api.js)
@@ -18,3 +23,5 @@ The big table
   * Use example
 
 ### How does it works
+
+TODO

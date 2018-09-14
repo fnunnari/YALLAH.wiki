@@ -9,6 +9,12 @@ The software architecture of YALLAH, together with a set of guidelines, allows d
 * The software architecture aims at supporting different real-time game engines.
 * (Under investigation) An automated mechanism to prevent or manage conflicts between functionalities.
 
+## Documentation
+
+The documentation is mantained in the [YALLAH wiki pages](https://github.com/fnunnari/YALLAH/wiki). The wiki pages can be downloaded locally as git repository at the address: https://github.com/fnunnari/YALLAH.wiki.git.
+
+_(We advise to edit the documenation locally, since images can be inserted as local files, rather than URLs.)_
+
 ## File organization
 
 File hierarchy for the Blender add-on:
@@ -52,7 +58,7 @@ Advantages of this organization:
 
 ## Relationship with MBLab
 
-### Thing to change when you update to a new version of MBLab
+Thing to change when you update to a new version of MBLab
 
 * EyeGaze setup.
   * Blender: The script to Setup the eye bones contains the indices of two vertex for each of the eye balls.
@@ -68,7 +74,7 @@ Advantages of this organization:
   
 ## Design patterns
 
-TODO
+TODO: Adapter, Facade, ...
 
 ## An example
 
@@ -76,30 +82,41 @@ TODO
 
 ## Develop Multi-Platform Features Using Haxe and Meta-Programming
 
-TODO
+Some of the code in YALLAH is developed using the [Haxe](https://haxe.org/) meta-programming language.
+The haxe code is then translated into C# code and copied into the Unity project.
+The Haxe code is Unity-independent; it uses basic data types that are then adapted to the Unity using a specific wrapping class.
+The advantage: if you switch (in future) to another game engine, you just translate the Haxe code to another language (e.g., C++ for Unreal Engine) and re-write only the adapter class.
 
-## Mary TTS
-
-The sequence table is then parsed by the script `Scripts/haxe_lib/MaryTTSBlendSequencer`.
-The main script to parse the realized durations and compute the weight for the viseme blendshapes of the character is implemented in Haxe:
-`SharedHaxeClasses/MaryTTSBlendSequencer.hx`.
-
-The MakeFile `SharedHaxeClasses/MakeFile` contains the directives to translate the Haxe code into both Python and C# and to update the code in the projects:
-
-* run `make` to translate the code.
-* run `make install` to copy the generated files into the Blender and Unity projects.
-
-For each target platform, a _wrapper_ will take care of the platform-specific stuff and invoke the Sequencer.
-The main duties of a wrapper are: handle HTTP connections to retrieve wav and realized durations, call the update function at high frequency, update the blendshape values of the character.
+* Install Haxe in you machine (i.e., have the `haxe` executable in your path)
+* Write your haxe code (e.g., `MaryTTSBlendSequencer.hx`)
+* `cd SharedHaxeClasses`
+* run `make` to compile
+* run `make install` to copy the code into `UnityProjects/YallahTestbed/Assets/YALLAH/Scripts/haxe_lib/`
+* Write your wrapper (e.g., `Scripts/tts/MaryTTSController.cs`)
 
 ## Deploy
 
-The script `Tools/buildSDK.command` automatically packs a new SDK release with the following files:
+The script `Tools/buildSDK.command` automatically packs a new SDK release with the following files. (Mac-only, for the moment.)
+
+Requirement. The wiki files must reside in a directory `YALLAH-wiki` at the same level of the main code repository:
+
+```txt
+MyCode/
+    YALLAH-git/
+        Tools/
+        ...
+    YALLAH-wiki/
+        Home.md
+        ...
+```
+
+The `buildSDK.command` creates and zips a directory with the following structure:
 
 ```txt
 YALLAH_SDK-yymmdd/
   yallah.zip                          - The Blender addon
   YALLAH_Unity-yymmdd.unitypackage    - The Unity assets
+  wiki.zip                            - A zip of the Wiki as pulled from the wiki repository
 ```
 
 The script currently works only on MacOSX. At the top of the script, the variable `UNITY_EXE` must refer to a valid Unity installation. It is needed to automatically pack the unitypackage.

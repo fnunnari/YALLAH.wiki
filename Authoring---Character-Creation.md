@@ -41,6 +41,8 @@ Then, a set of scripts must be executed. Each script fixes a specific aspect of 
 
   ![Yallah Addon](Pics/Blender-Screen%20Shot-YallahAddon.png "Yallah Addon")
 
+* Download the [YALLAH-Assets-YYMMDD.zip](http://www.dfki.de/~fanu01/YALLAH/Assets) if you want to provide your character with clothes and animations.
+
 ## Choose a name
 
 Choose a name for your character.

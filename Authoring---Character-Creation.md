@@ -3,7 +3,6 @@
 
 This document is a chapter of the [YALLAH Manual](Home) series.
 In this chapter we describe how you can use the YALLAH system to create a new virtual character.
-Please, refer to other chapters to learn how to deploy virtual characters in real-time engines like the Blender Game Engine and Unity.
 
 This chapter assumes that the author has a basic knowledge of the Blender 3D authoring software,
 in particular how to configure the layout of the GUI, select objects, investigate properties, and load and execute scripts.

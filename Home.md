@@ -5,7 +5,7 @@ This is the first and Main chapter of the Instruction Manual for project YALLAH.
 
 YALLAH stands for **Yet Another Low-Level Agent Handler**.
 
-Main Open Source repository: https://github.com/fnunnari/YALLAH.
+Main Open Source repository: <https://github.com/fnunnari/YALLAH>.
 
 ## Description
 

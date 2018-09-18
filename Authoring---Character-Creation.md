@@ -263,4 +263,4 @@ We have a comfortable Button for this:
 ## Final Remarks
 
 At this point the Blender scene in ready to be imported in a Game Engine.
-See the next guide [Manual - Authoring - Unity Deploy](Authoring%20-%20Unity%20Deploy.md) to use the created character in the Unity Game Engine.
+See the next guide [Manual - Authoring - Unity Deploy](Authoring%20-%20Unity%20Deploy) to use the created character in the Unity Game Engine.

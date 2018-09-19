@@ -187,20 +187,28 @@ For each piece of clothes you want to add:
 * Configure the clothes:
   * Set the parent of the clothes object (e.g., `Bottoms`) to the Armature object (e.g., `Anna_armature`)
   * ![Parenting Clothes](Pics/Blender-Screen%20Shot-ParentingClothes.png)
-  * **Add an Armature modifier** to the Bottoms.
-    * **Set** the target armature, e.g., `Object: Anna`
 * Fit the clothes to the character:
   * Open the `ManuelBastionLIB` tab and the panel `AFTER-CREATION TOOLS -> PROXY FITTING`
   * **Select** the `Character` mesh (e.g., `Anna_body`)
   * **Select** the piece of clothes as `Proxy` (e.g., `Bottoms`)
   * Leave `Offset: 0` and `Influence: 20`
   * **Select** `Fit Proxy`
+    * This will also automatically add an Armature modifier to the fitted object (e..g, Bottoms).
   * ![Proxy Fitting for the Clothes](Pics/Blender-Screen%20Shot-ProxyFitting.png)
 * Repeat for each piece of clothes you want to add.
 
 By selecting the armature in Pose mode, you can now verify that the clothes move together with the body.
 
 ![Clothes fitted and animated](Pics/Blender-Screen%20Shot-MBLabClothesFittedAndAnimated.png)
+
+## Import Hair (Optional)
+
+It works exactly as per the clothes. In short:
+
+* From the menu **Select** `File --> Append`
+* Locate, e.g., `YallahAssets/Hair/WomanHair-02-MiddlePart.blend`
+* Select `Object/Hair` and `Append from Library`
+* Fit the Hair to the character (`Fit Proxy`, exactly as you did for the clothes)
 
 ## Remove unneeded vertices
 

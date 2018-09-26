@@ -19,11 +19,11 @@ The package will add the following folder to your Assets:
   Scripts/
 ```
 
-The `Characters` folder contains two basic, naked characters; one male and one female, generated using MBLab and the default body proportions. 
+The `Characters` folder contains two basic, naked characters; one male and one female, generated using MBLab and the default body proportions.
 
 The `Scenes` folder contains Test scenes that put both characters in a minimalistic demo stage. They are stress tests activating all functionalities at the same time. Don't be surprised if the characters look psychotic.
 
-The `Scripts` folder contains the _Motion Controllers_ of the characters, i.e., the scripts enabling their interactive animation. 
+The `Scripts` folder contains the _Motion Controllers_ of the characters, i.e., the scripts enabling their interactive animation.
 
 The rest of this document explains the procedure to apply the scripts to a freshly imported character.
 

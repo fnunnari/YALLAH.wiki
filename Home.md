@@ -28,18 +28,18 @@ Please, see the main project [README](https://github.com/fnunnari/YALLAH/blob/ma
 The manual is divided in several sections:
 
 1. for 3D Authors, Artists:
-    * The **[Character Creation Manual](Authoring%20-%20Character%20Creation)** explains how to create a new Character in Blender.
-    * The **[Unity Deploy Manual](Authoring%20-%20Unity%20Deploy)** explains how to use a character in Unity.
+    * The [Character Creation Manual](Authoring%20-%20Character%20Creation) explains how to create a new Character in Blender.
+    * The [Unity Deploy Manual](Authoring%20-%20Unity%20Deploy) explains how to transfer a character in Unity.
 2. for 3D Developers:
-    * The **[Developer Manual](Developer)** explains to developers how to script the behavior of YALLAH characters in real-time environments (like Unity or WebPages).
-3. for 3D researchers, YALLAH programmers:
-    * The **[Contributor Manual](Contributor)** is for developers and researchers who want to contribute to the YALLAH project. This manual gives the guidelines to develop new motion controllers.
+    * The [Unity API Manual](Developer%20-%20Unity%20API.md) is the reference for C# developers who want to script the real-time behavior of YALLAH characters in Unity.
+3. for 3D Researchers, YALLAH programmers:
+    * The [Contributor Manual](Contributor) is for developers and researchers who want to contribute to the YALLAH project. This manual gives the guidelines to develop new motion controllers.
 
 ## Some more details
 
 * For the creation of virtual characters, YALLAH relies on [Blender](https://www.blender.org/) and the [Manuel Bastioni Laboratory](http://www.manuelbastioni.com/) free add-on.
 * A set of additional scripts customize the character to make it ready for use in a real-time engine like [Unity](https://unity3d.com/).
 * The generated character can be used in the Unity Engine. In this configuration the character can be integrated as Asset in any Unity project and deployed on most desktop, mobile, and web platforms.
-* _Features_, like eye-blinking, eye gaze, animated Text-to-speak (and others), can be enabled or disabled according to the needs (application domain, performance, ...)
+* _Features_, like eye-blinking, eye gaze, animated Text-to-speech (and others), can be enabled or disabled according to the needs (application domain, performance, ...)
 * A set of dedicated scripts allow to build a Unity project for WebGL and use the high-level API (LookAt, SpeakText, ...) directly from the web pages via JavaScript code.
 * If a developer wants to implement new motion controllers (e.g., locomotion), a set of guidelines and design patterns allow him/her to inject the new feature into the system without breaking the compatibility with existing ones.

@@ -1,4 +1,4 @@
-# Project YALLAH - Developers Manual: Unity API
+# Project YALLAH - Developers Manual: Unity API (Controlling the Behavior of Characters)
 
 In this document, we list and comment the methods of the YALLAH High-level Unity API.
 

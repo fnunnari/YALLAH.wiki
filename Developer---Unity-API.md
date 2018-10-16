@@ -70,6 +70,19 @@ Methods:
 * `void SetExpressionTransitionTime(float transition_time_secs)` set the time needed for a transition between facial expressions.
 * `float GetExpressionTransitionTime()` returns the time, in seconds, needed for the transition between facial expressions.
 
+## Eye Blink
+
+* C# script component: `Scripts/eyeblink/EyeBlinkController.cs`
+* Attached to: Mesh
+
+Notes:
+
+This functionality let the character blink its eyes at irregular intervals.
+
+Methods:
+
+No public methods available for this functionality.
+
 ## Eye Gaze
 
 * C# script component: `Scripts/eyegaze/EyeHeadGazeController.cs`
@@ -77,7 +90,7 @@ Methods:
 
 Notes:
 
-This functinality takes control of the movement of the neck bone and updates it thorugh the `LateUpdate()`. If you want to leave the control of the neck to other animations, you must disable the neck rotation for this script.
+This functionality takes control of the movement of the neck bone and updates it through the `LateUpdate()`. If you want to leave the control of the neck to other animations, you must disable the neck rotation for this script.
 
 Methods:
 

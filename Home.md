@@ -31,7 +31,7 @@ The manual is divided in several sections:
     * The [Character Creation Manual](Authoring%20-%20Character%20Creation) explains how to create a new Character in Blender.
     * The [Unity Deploy Manual](Authoring%20-%20Unity%20Deploy) explains how to transfer a character in Unity.
 2. for 3D Developers:
-    * The [Unity API Manual](Developer%20-%20Unity%20API.md) is the reference for C# developers who want to script the real-time behavior of YALLAH characters in Unity.
+    * The [Unity API Manual](Developer%20-%20Unity%20API) is the reference for C# developers who want to script the real-time behavior of YALLAH characters in Unity.
 3. for 3D Researchers, YALLAH programmers:
     * The [Contributor Manual](Contributor) is for developers and researchers who want to contribute to the YALLAH project. This manual gives the guidelines to develop new motion controllers.
 

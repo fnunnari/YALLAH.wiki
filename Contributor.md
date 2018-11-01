@@ -120,3 +120,24 @@ YALLAH_SDK-yymmdd/
 ```
 
 The script currently works only on MacOSX. At the top of the script, the variable `UNITY_EXE` must refer to a valid Unity installation. It is needed to automatically pack the unitypackage.
+
+## Features
+
+It follows a list of the _features_, aka _Motion Controllers_ developed for YALLAH. For each _feature_ there is here a brief technical description and optionally a link to a wiki page with a detailed description.
+
+For each feature, its manual describes what the editing procedurally made in Blender and a description of the software ran in Unity.
+
+* EyeBlink. There is no need of edits in Blender. The Motino Controller simply uses two BlendShapes to close the eye lids. The source code of the core logic is in Haxe. See `SharedHaxeClasses/EyeBlinker.hx`.
+* Text-to-Speech. See the [Text-to-speech Contributor Page](Contributor%20-%20Text-to-speech).
+* Locomotion -- TODO
+* Eye Gaze -- TODO
+* Material Fix for Real-time render -- TODO
+* Camera motion -- TODO
+
+## Content / Assets
+
+We developed a set of pipelines to retrieve assets for our characters, described step-by-step in their own instructions page.
+
+* [Acquiring Animations FromMixamo](Contributor%20-%20AcquiringAnimationsFromMixamo)
+* [Acquiring Clothes From Fuse](Contributor%20-%20AcquiringClothesFromFuse)
+* [Acquiring Clothes From MakeHuman](Contributor%20-%20AcquiringClothesFromMakeHuman)

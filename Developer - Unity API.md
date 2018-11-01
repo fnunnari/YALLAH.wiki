@@ -38,7 +38,7 @@ public class SpeechTest : MonoBehaviour {
             this.ttsController.MaryTTSspeak("Pressed secondary button.");
 
         if (Input.GetMouseButtonDown(2))
-            this.ttsController.MaryTTSspeak("Pressed middle click.");		
+            this.ttsController.MaryTTSspeak("Pressed middle click.");
   }
 
 }

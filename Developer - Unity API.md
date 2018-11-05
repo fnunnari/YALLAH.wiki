@@ -53,7 +53,8 @@ The methods are grouped by functionality.
 
 Methods:
 
-* `void  MaryTTSspeak(string)` gets a text as input and converts it to speech using Mary TTS platform.
+* `void MaryTTSspeak(string)` gets a text as input and converts it to speech using Mary TTS platform.
+* `void MaryTTSstopSpeaking()` stops speech sound and lips movement.
 * `bool IsMaryTTSspeaking()` returns `true` if the character is currently speaking, `false` otherwise.
 
 ## Facial Expressions
@@ -111,10 +112,11 @@ Methods:
 * `string[] ListAnimationClips()` returns the list of the animations that you can play.
 * `void PlayAnimationClip(string clip_name)` plays the animation with the name provided as input. If an animation with that name is not available, nothing is played. If another animation is already playing, it is not interrupted.
 * `void PlayAnimationClip(string clip_name)`. As above, but uses the animation index instead of its name.
-* `bool IsAnimationClipPlaying()` returns true if an animation clip is already playing, 0 otherwise.
+* `bool IsAnimationClipPlaying()` returns true if an animation clip is already playing, false otherwise.
 * `string GetPlayingAnimationClipName()` returns the name of the currently playing animation.
 * `void EnableAmbientAnimation()` enables the ambient animation. When an animation clip is NOT playing, the character loops on a slow idle animation instead of standing straight.
-* `void DisableAmbientAnimation()` disable the abiant motion. When an animation clip is NOT playing, the character will go back to a static pose.
+* `void DisableAmbientAnimation()` disable the ambient motion. When an animation clip is NOT playing, the character will go back to a static pose.
+* `void IsAmbientAnimationEnabled()` returns `true` if the characters goes back to the ambient motion when the current animation clip is stopped.
 
 ## Locomotion
 
@@ -131,4 +133,5 @@ Notes:
 Methods:
 
 * `public void WalkTo (Vector3 target_position)` starts the locomotion procedure until the character reaches the specified position.
+* `public void StopWalking()` stops the locomotion.
 * `public bool IsWalking()` returns `true` if the character is currently walking, `false` otherwise.
